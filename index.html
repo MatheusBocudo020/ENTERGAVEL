@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161311">
+  <meta name="description" content="100 prompts de fotografia de marca para empreendedoras, com capas, downloads e três bônus práticos.">
+  <title>Biblioteca Premium · PosicionAI</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="config.js" defer></script>
+  <script src="prompts.js" defer></script>
+  <script src="biblioteca.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#biblioteca">Pular para a biblioteca</a>
+  <header class="header">
+    <div class="shell nav">
+      <a class="wordmark" href="#inicio" aria-label="PosicionAI, início"><span aria-hidden="true">✳</span>Posicion<b>AI</b></a>
+      <nav aria-label="Principal"><a href="#biblioteca">Biblioteca</a><a href="#bonus">Bônus</a></nav>
+      <a class="member" href="#como-usar">Como usar</a>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="shell hero" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="eyebrow">Biblioteca Premium</p>
+        <h1 id="titulo">O seu próximo<br><em>ensaio começa aqui.</em></h1>
+        <p>100 prompts para criar retratos de trabalho, editoriais e cenas da sua rotina a partir de uma foto sua.</p>
+        <a class="button primary" href="#biblioteca">Explorar os prompts</a>
+      </div>
+      <figure>
+        <img src="assets/capas/cafe-com-notebook.jpg" width="1024" height="1536" alt="Mulher com notebook e xícara de café em uma poltrona, sob luz natural" fetchpriority="high">
+        <figcaption>Uma foto de referência, muitas formas de aparecer.</figcaption>
+      </figure>
+    </section>
+    <section class="catalog" id="biblioteca" aria-labelledby="titulo-biblioteca">
+      <div class="shell">
+        <div class="section-header">
+          <div><p class="eyebrow">100 prompts · 10 categorias</p><h2 id="titulo-biblioteca">Encontre a sua cena.</h2></div>
+          <button class="button secondary" type="button" id="download-library">Baixar biblioteca <span class="extension">TXT</span></button>
+        </div>
+        <form class="search" role="search">
+          <label class="visually-hidden" for="search">Buscar na biblioteca</label>
+          <input id="search" type="search" placeholder="Busque por tema, cenário ou formato" autocomplete="off">
+        </form>
+        <div class="categories" id="categories">
+          <button type="button" class="category" data-category="retratos" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/01-retrato-de-estudio.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Retratos de marca</strong></span>
+          </button>
+          <button type="button" class="category" data-category="luz-natural" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/02-luz-da-janela.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Luz de janela</strong></span>
+          </button>
+          <button type="button" class="category" data-category="bastidores" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/03-bastidores.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Bastidores do negócio</strong></span>
+          </button>
+          <button type="button" class="category" data-category="cidade" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/04-cafe-na-cidade.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Marca na cidade</strong></span>
+          </button>
+          <button type="button" class="category" data-category="lideranca" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/05-no-escritorio.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Liderança e estratégia</strong></span>
+          </button>
+          <button type="button" class="category" data-category="movimento" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/06-passeio-de-carro.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Rotina em movimento</strong></span>
+          </button>
+          <button type="button" class="category" data-category="editorial" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/07-editorial-cobre.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Editorial de moda</strong></span>
+          </button>
+          <button type="button" class="category" data-category="atendimento" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/08-no-lounge.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Atendimento e conexão</strong></span>
+          </button>
+          <button type="button" class="category" data-category="cotidiano" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/09-pausa-para-o-cafe.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Pausas e cotidiano</strong></span>
+          </button>
+          <button type="button" class="category" data-category="campanhas" aria-pressed="false" aria-controls="result-panel">
+            <img src="assets/capas/10-retrato-na-rua.jpg" width="1024" height="1536" alt="" loading="lazy">
+            <span class="category-caption"><small>10 prompts</small><strong>Campanhas e lançamentos</strong></span>
+          </button>
+        </div>
+        <section class="result-panel" id="result-panel" aria-labelledby="results-title" hidden>
+          <div class="result-header">
+            <div><h3 id="results-title" tabindex="-1"></h3><p id="results-summary"></p></div>
+            <div class="result-actions">
+              <button type="button" class="button secondary" id="category-download">Baixar categoria <span class="extension">TXT</span></button>
+              <button type="button" class="button quiet" id="close-results">Voltar às categorias</button>
+            </div>
+          </div>
+          <p id="result-count" role="status"></p>
+          <div id="results" class="prompts"></div>
+        </section>
+        <noscript><p>Ative o JavaScript para abrir os prompts e baixar a biblioteca.</p></noscript>
+      </div>
+    </section>
+    <section class="shell instructions" id="como-usar" aria-labelledby="titulo-como">
+      <div><p class="eyebrow">Da referência ao retrato</p><h2 id="titulo-como">Como usar.</h2></div>
+      <ol>
+        <li><strong>Escolha uma foto sua.</strong><p>Use uma imagem recente com o rosto nítido, bem iluminado e sem filtro pesado.</p></li>
+        <li><strong>Copie um prompt.</strong><p>Escolha pela cena e pelo destino da foto. Você pode acrescentar seu ramo no detalhe do prompt.</p></li>
+        <li><strong>Envie os dois ao ChatGPT.</strong><p>Compare o resultado com a referência e peça um ajuste por vez até se reconhecer.</p></li>
+      </ol>
+    </section>
+    <section class="bonus" id="bonus" aria-labelledby="titulo-bonus">
+      <div class="shell">
+        <div class="section-header"><div><p class="eyebrow">Materiais complementares</p><h2 id="titulo-bonus">Seus bônus.</h2></div></div>
+        <div class="bonus-grid">
+          <article class="bonus-card">
+            <h3>Checklist das 12 Fotos Essenciais</h3><p>Planeje o que fotografar para o perfil, o site, as propostas e os lançamentos.</p>
+            <div class="bonus-buttons"><a class="button secondary" href="materiais/checklist-12-fotos.txt" download>Baixar checklist</a><a class="button quiet drive" data-drive="checklist" target="_blank" rel="noopener noreferrer" aria-label="Acessar o checklist no Drive">Acessar no Drive</a></div>
+          </article>
+          <article class="bonus-card">
+            <h3>Roteiro Comece em 5 Minutos</h3><p>Escolha a referência, copie um comando e gere sua primeira imagem com um roteiro por minuto.</p>
+            <div class="bonus-buttons"><a class="button secondary" href="materiais/comece-em-5-minutos.txt" download>Baixar roteiro</a><a class="button quiet drive" data-drive="roteiro" target="_blank" rel="noopener noreferrer" aria-label="Acessar o roteiro no Drive">Acessar no Drive</a></div>
+          </article>
+          <article class="bonus-card">
+            <h3>Guia Anti-Cara-de-IA</h3><p>Identifique sinais de imagem artificial e use comandos de revisão para corrigir cada detalhe.</p>
+            <div class="bonus-buttons"><a class="button secondary" href="materiais/guia-anti-cara-de-ia.txt" download>Baixar guia</a><a class="button quiet drive" data-drive="guia" target="_blank" rel="noopener noreferrer" aria-label="Acessar o guia no Drive">Acessar no Drive</a></div>
+          </article>
+        </div>
+        <p class="drive-note" id="drive-note" hidden>Os links do Drive serão liberados em breve.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell"><a class="wordmark" href="#inicio" aria-label="PosicionAI, início"><span aria-hidden="true">✳</span>Posicion<b>AI</b></a><a href="#inicio">Voltar ao topo</a></div></footer>
+  <dialog aria-labelledby="prompt-title" id="prompt-dialog">
+    <button class="close" type="button" aria-label="Fechar prompt" id="close-prompt">×</button>
+    <p class="eyebrow" id="prompt-meta"></p>
+    <h2 id="prompt-title"></h2>
+    <p class="modal-help">Anexe sua foto de referência na mesma conversa em que colar o prompt.</p>
+    <label for="business">Seu ramo <span>(opcional)</span></label>
+    <input id="business" maxlength="120" placeholder="Ex. consultoria financeira, moda ou estética">
+    <div class="prompt-text" id="prompt-text" tabindex="0" aria-label="Texto do prompt"></div>
+    <div class="dialog-actions">
+      <button type="button" class="button primary" id="copy-prompt">Copiar prompt</button>
+      <button type="button" class="button secondary" id="download-prompt">Baixar TXT</button>
+    </div>
+    <p class="copy-status" id="copy-status" role="status"></p>
+  </dialog>
+</body>
+</html>
